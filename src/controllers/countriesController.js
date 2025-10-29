@@ -136,7 +136,6 @@ async function refreshCountries(req, res, next) {
   }
 }
 
-
 // GET /countries [filters + sorting]
 async function getCountries(req, res, next) {
   try {
